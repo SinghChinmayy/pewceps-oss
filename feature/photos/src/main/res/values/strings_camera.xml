@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Camera guidance (design m3b section 1). The degree sign is part of the copy. -->
+    <string name="camera_ghost_label">Ghost</string>
+    <string name="camera_ghost_none">None</string>
+    <string name="camera_ghost_low">Low</string>
+    <string name="camera_ghost_medium">Medium</string>
+    <string name="camera_ghost_strong">Strong</string>
+    <!-- Spoken form of a chip, TalkBack adds "selected". -->
+    <string name="camera_ghost_chip_description">Ghost, %1$s</string>
+    <string name="camera_ghost_no_earlier">No earlier photo of %1$s, so no ghost yet.</string>
+
+    <string name="camera_cue_hold_upright">Hold the phone upright</string>
+    <string name="camera_cue_tilt_away">Tilt the top away by %1$d°</string>
+    <string name="camera_cue_tilt_towards">Tilt the top towards you by %1$d°</string>
+    <string name="camera_cue_matches">Matches last angle</string>
+    <!-- Live-region wording: the direction only, so TalkBack speaks when the state changes and not every degree. -->
+    <string name="camera_cue_tilt_away_spoken">Tilt the top away</string>
+    <string name="camera_cue_tilt_towards_spoken">Tilt the top towards you</string>
+
+    <string name="camera_first_face_photo_hint">First %1$s photo. Fit your face inside the oval. Its angle will be saved to guide the next one.</string>
+    <string name="camera_first_photo_hint">First %1$s photo. Fit your body inside the frame. Its angle will be saved to guide the next one.</string>
+    <string name="camera_first_photo_hint_dismiss">Dismiss hint</string>
+</resources>

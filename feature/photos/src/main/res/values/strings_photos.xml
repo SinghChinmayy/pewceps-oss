@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pose names (design m3 0.2). Display name, then the spoken form for TalkBack. -->
+    <string name="skin_check_in_row">Skin check-in · %1$s</string>
+    <string name="skin_check_in_spoken">Skin check-in, %1$s. Open that day</string>
+    <string name="photo_add_skincare_title">Skincare check-in</string>
+    <string name="photo_add_skincare_subtitle">Log today’s skin check-in</string>
+    <string name="group_filter_description">Show photos</string>
+    <string name="group_all">All</string>
+    <string name="group_body">Body</string>
+    <string name="group_skin">Skin</string>
+    <string name="pose_front">Front</string>
+    <string name="pose_back">Back</string>
+    <string name="pose_side_left">Side left</string>
+    <string name="pose_side_right">Side right</string>
+    <string name="pose_biceps_left">Biceps left</string>
+    <string name="pose_biceps_right">Biceps right</string>
+    <string name="pose_abs">Abs</string>
+    <string name="pose_quads">Quads</string>
+    <string name="pose_calves">Calves</string>
+    <string name="pose_shoulders">Shoulders</string>
+    <string name="pose_face_front">Face front</string>
+    <string name="pose_face_left">Face left</string>
+    <string name="pose_face_right">Face right</string>
+
+    <string name="pose_spoken_front">Front</string>
+    <string name="pose_spoken_back">Back</string>
+    <string name="pose_spoken_side_left">Left side</string>
+    <string name="pose_spoken_side_right">Right side</string>
+    <string name="pose_spoken_biceps_left">Left biceps</string>
+    <string name="pose_spoken_biceps_right">Right biceps</string>
+    <string name="pose_spoken_abs">Abs</string>
+    <string name="pose_spoken_quads">Quads</string>
+    <string name="pose_spoken_calves">Calves</string>
+    <string name="pose_spoken_shoulders">Shoulders</string>
+    <string name="pose_spoken_face_front">Face front</string>
+    <string name="pose_spoken_face_left">Face left</string>
+    <string name="pose_spoken_face_right">Face right</string>
+</resources>

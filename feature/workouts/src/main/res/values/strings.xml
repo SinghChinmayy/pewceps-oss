@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exercises_title">Exercises</string>
+    <string name="exercises_back">Back</string>
+    <string name="exercises_open_library">Exercises</string>
+    <string name="exercises_create">Create exercise</string>
+    <string name="exercises_search_hint">Search exercises</string>
+    <string name="exercises_search_clear">Clear search</string>
+    <string name="exercises_filter_equipment">Equipment</string>
+    <string name="exercises_filter_muscle">Muscle group</string>
+    <string name="exercises_filter_any">All</string>
+    <string name="exercises_empty_title">No exercises yet</string>
+    <string name="exercises_empty_body">Create an exercise and it will show up here.</string>
+    <string name="exercises_no_results_title">No exercises match</string>
+    <string name="exercises_no_results_body">Try another name, equipment or muscle group.</string>
+    <string name="exercises_clear_filters">Clear filters</string>
+    <string name="exercises_row_secondary">%1$s · %2$s</string>
+    <string name="exercises_loading">Loading exercises</string>
+</resources>

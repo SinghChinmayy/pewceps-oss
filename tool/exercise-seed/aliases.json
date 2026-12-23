@@ -1,0 +1,52 @@
+{
+  "same": {
+    "exm:bent-over-barbell-row": "rdb:barbell-row",
+    "exm:upright-cable-row": "rdb:cable-upright-row",
+    "exm:donkey-calf-raises": "rdb:donkey-calf-raise",
+    "exm:dumbbell-lunges": "rdb:db-lunge",
+    "exm:split-squat-with-dumbbells": "rdb:dumbbell-split-squat",
+    "exm:kettlebell-windmill": "rdb:kettlebell-windmills",
+    "exm:side-neck-stretch": "rdb:neck-side-stretch",
+    "exm:one-arm-kettlebell-row": "rdb:one-arm-kettlebell-row",
+    "exm:one-arm-kettlebell-swings": "rdb:one-arm-kettlebell-swing",
+    "exm:reverse-grip-bent-over-rows": "rdb:reverse-grip-bent-over-row",
+    "exm:running-treadmill": "rdb:treadmill-running",
+    "exm:scissor-kick": "rdb:scissor-kicks",
+    "exm:seated-cable-rows": "rdb:seated-cable-row",
+    "exm:split-squats": "rdb:split-squat",
+    "exm:squats-with-bands": "exm:squat-with-bands",
+    "exm:zercher-squats": "rdb:zercher-squat",
+    "exm:smith-machine-decline-press": "exm:decline-smith-press",
+    "exm:pallof-press": "rdb:cable-pallof-press",
+    "exm:bodyweight-walking-lunge": "rdb:walking-lunge",
+    "exm:flat-bench-leg-pull-in": "rdb:bench-leg-pull-in",
+    "exm:close-grip-front-lat-pulldown": "rdb:close-grip-lat-pulldown",
+    "rdb:stability-ball-push-up-hands-on-ball": "rdb:stability-ball-push-up"
+  },
+  "not_same": [
+    [
+      "exm:rack-pull-with-bands",
+      "rdb:rack-pull"
+    ],
+    [
+      "exm:close-grip-ez-bar-curl-with-band",
+      "rdb:close-grip-ez-bar-curl"
+    ],
+    [
+      "exm:close-grip-ez-bar-curl",
+      "rdb:close-grip-barbell-curl"
+    ],
+    [
+      "exm:deadlift-with-bands",
+      "rdb:deadlift"
+    ],
+    [
+      "exm:machine-bench-press",
+      "rdb:smith-machine-bench-press"
+    ],
+    [
+      "exm:smith-machine-calf-raise",
+      "rdb:machine-calf-raise"
+    ]
+  ]
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Progress photos: the round camera button that opens the camera at once. -->
+    <string name="capture_button_label">Take photo</string>
+</resources>

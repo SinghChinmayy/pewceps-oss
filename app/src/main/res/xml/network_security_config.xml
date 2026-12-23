@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Sync talks to the user's own server over Tailscale. Plain http is allowed only for Tailscale MagicDNS
+  names (*.ts.net): WireGuard already encrypts that link. Everything else stays https-only.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">ts.net</domain>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App bar -->
+    <string name="home_title">Workouts</string>
+    <string name="home_back">Back</string>
+    <string name="home_open_settings">Workout settings</string>
+
+    <!-- Actions -->
+    <string name="home_start_empty">Start empty workout</string>
+    <string name="home_copy_past">Copy past</string>
+    <string name="home_live_soon">Live workouts come in the next update</string>
+
+    <!-- Routine cards -->
+    <plurals name="home_exercise_count">
+        <item quantity="one">%d exercise</item>
+        <item quantity="other">%d exercises</item>
+    </plurals>
+    <string name="home_not_done_yet">Not done yet</string>
+    <string name="home_routine_start">Start</string>
+    <string name="home_routine_start_named">Start %1$s</string>
+
+    <!-- History -->
+    <string name="home_history_title">History</string>
+    <string name="home_previous_month">Previous month</string>
+    <string name="home_next_month">Next month</string>
+    <plurals name="home_week_streak">
+        <item quantity="one">%d week streak</item>
+        <item quantity="other">%d week streak</item>
+    </plurals>
+    <string name="home_day_trained">%1$s, %2$s</string>
+    <string name="home_day_filter_clear">Show all workouts, clear %1$s filter</string>
+    <string name="home_history_empty_title">No workouts yet</string>
+    <string name="home_history_empty_body">Finished workouts show up here.</string>
+    <string name="home_history_day_empty">No workouts on this day.</string>
+
+    <!-- Workout cards -->
+    <string name="home_stat_time">Time</string>
+    <string name="home_stat_volume">Volume</string>
+    <string name="home_stat_sets">Sets</string>
+    <plurals name="home_exercise_line">
+        <item quantity="one">%1$d set %2$s</item>
+        <item quantity="other">%1$d sets %2$s</item>
+    </plurals>
+    <plurals name="home_more_exercises">
+        <item quantity="one">%d more exercise</item>
+        <item quantity="other">%d more exercises</item>
+    </plurals>
+    <string name="home_copy_workout">Copy workout</string>
+    <string name="home_copy_workout_named">Copy %1$s</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Review after capture (design m3b section 2). -->
+    <string name="review_title">New photo</string>
+    <string name="review_back">Back</string>
+    <string name="review_photo_description">Photo just taken, %1$s</string>
+    <string name="review_row_pose">Pose</string>
+    <string name="review_row_date">Date</string>
+    <string name="review_date_today">Today, %1$s</string>
+    <string name="review_pose_description">Pose, %1$s. Change</string>
+    <string name="review_date_description">Date, %1$s. Change</string>
+    <string name="review_note_hint">Note (optional)</string>
+    <string name="review_note_counter">%1$d/%2$d</string>
+    <string name="review_angle_caption">Angle saved to guide your next %1$s photo.</string>
+    <string name="review_retake">Retake</string>
+    <string name="review_save">Save</string>
+    <string name="review_saved_to">Saved to %1$s</string>
+
+    <!-- Photo note on Photo detail (design m3b section 2, last line). -->
+    <string name="note_add">Add note</string>
+    <string name="note_edit">Edit note</string>
+    <string name="note_dialog_title">Note</string>
+    <string name="note_hint">Note (optional)</string>
+    <string name="note_save">Save</string>
+    <string name="note_cancel">Cancel</string>
+</resources>

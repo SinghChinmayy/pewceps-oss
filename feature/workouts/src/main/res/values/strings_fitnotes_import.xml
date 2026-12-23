@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fitnotes_import_title">Import from FitNotes</string>
+    <string name="fitnotes_import_intro_title">FitNotes backup file</string>
+    <string name="fitnotes_import_intro_body">Import workout history, sets, and exercises from a FitNotes (.fitnotes) backup. Matching library exercises are reused and unmatched ones are created as custom exercises.</string>
+    <string name="fitnotes_import_choose_file">Choose .fitnotes file</string>
+    <string name="fitnotes_import_choose_another">Choose another file</string>
+    <string name="fitnotes_import_parsing">Reading FitNotes backup…</string>
+    <string name="fitnotes_import_importing">Importing workouts…</string>
+    <string name="fitnotes_import_section_summary">Backup summary</string>
+    <string name="fitnotes_import_section_options">Options</string>
+    <string name="fitnotes_import_section_exercises">Exercises</string>
+    <string name="fitnotes_import_skip_existing_title">Skip dates already in Pewceps</string>
+    <string name="fitnotes_import_done_title">Import complete</string>
+    <string name="fitnotes_import_done_button">Done</string>
+    <string name="fitnotes_import_retry_button">Choose another file</string>
+    <plurals name="fitnotes_import_action_count">
+        <item quantity="one">Import %d workout</item>
+        <item quantity="other">Import %d workouts</item>
+    </plurals>
+    <string name="fitnotes_import_action_nothing">Nothing new to import</string>
+</resources>

@@ -1,0 +1,813 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "1f36fb64df106aedbdf4c6383f9231ed",
+    "entities": [
+      {
+        "tableName": "hc_records",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `record_type` TEXT NOT NULL, `category` TEXT NOT NULL, `start_time_millis` INTEGER NOT NULL, `end_time_millis` INTEGER NOT NULL, `start_zone_offset_seconds` INTEGER, `end_zone_offset_seconds` INTEGER, `data_origin_package` TEXT NOT NULL, `recording_method` INTEGER NOT NULL, `device_type` INTEGER, `device_manufacturer` TEXT, `device_model` TEXT, `client_record_id` TEXT, `client_record_version` INTEGER NOT NULL, `last_modified_time_millis` INTEGER NOT NULL, `primary_summary` TEXT NOT NULL, `primary_value` REAL, `primary_unit` TEXT, `payload_json` TEXT NOT NULL, `fetched_at_millis` INTEGER NOT NULL, `updated_at` INTEGER NOT NULL, `synced_at` INTEGER, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "recordType",
+            "columnName": "record_type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "category",
+            "columnName": "category",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startTimeMillis",
+            "columnName": "start_time_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endTimeMillis",
+            "columnName": "end_time_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startZoneOffsetSeconds",
+            "columnName": "start_zone_offset_seconds",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "endZoneOffsetSeconds",
+            "columnName": "end_zone_offset_seconds",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "dataOriginPackage",
+            "columnName": "data_origin_package",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "recordingMethod",
+            "columnName": "recording_method",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deviceType",
+            "columnName": "device_type",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "deviceManufacturer",
+            "columnName": "device_manufacturer",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "deviceModel",
+            "columnName": "device_model",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "clientRecordId",
+            "columnName": "client_record_id",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "clientRecordVersion",
+            "columnName": "client_record_version",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastModifiedTimeMillis",
+            "columnName": "last_modified_time_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "primarySummary",
+            "columnName": "primary_summary",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "primaryValue",
+            "columnName": "primary_value",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "primaryUnit",
+            "columnName": "primary_unit",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "payloadJson",
+            "columnName": "payload_json",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fetchedAtMillis",
+            "columnName": "fetched_at_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "syncedAt",
+            "columnName": "synced_at",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_hc_records_record_type_start_time_millis",
+            "unique": false,
+            "columnNames": [
+              "record_type",
+              "start_time_millis"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_records_record_type_start_time_millis` ON `${TABLE_NAME}` (`record_type`, `start_time_millis`)"
+          },
+          {
+            "name": "index_hc_records_start_time_millis",
+            "unique": false,
+            "columnNames": [
+              "start_time_millis"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_records_start_time_millis` ON `${TABLE_NAME}` (`start_time_millis`)"
+          },
+          {
+            "name": "index_hc_records_data_origin_package",
+            "unique": false,
+            "columnNames": [
+              "data_origin_package"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_records_data_origin_package` ON `${TABLE_NAME}` (`data_origin_package`)"
+          },
+          {
+            "name": "index_hc_records_synced_at",
+            "unique": false,
+            "columnNames": [
+              "synced_at"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_records_synced_at` ON `${TABLE_NAME}` (`synced_at`)"
+          }
+        ]
+      },
+      {
+        "tableName": "hc_daily_metrics",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`day_iso` TEXT NOT NULL, `steps` INTEGER, `distance_meters` REAL, `active_calories_kcal` REAL, `total_calories_kcal` REAL, `basal_calories_kcal` REAL, `elevation_gained_meters` REAL, `floors_climbed` REAL, `wheelchair_pushes` INTEGER, `exercise_duration_min` INTEGER, `sleep_duration_min` INTEGER, `mindfulness_duration_min` INTEGER, `hydration_ml` REAL, `nutrition_calories_kcal` REAL, `nutrition_protein_g` REAL, `nutrition_carbs_g` REAL, `nutrition_fat_g` REAL, `resting_hr_bpm` REAL, `hr_avg_bpm` REAL, `hr_min_bpm` REAL, `hr_max_bpm` REAL, `hrv_rmssd_ms` REAL, `spo2_pct` REAL, `respiratory_rate_rpm` REAL, `skin_temp_delta_c` REAL, `weight_kg` REAL, `body_fat_pct` REAL, `source_origin` TEXT, `updated_at` INTEGER NOT NULL, `synced_at` INTEGER, PRIMARY KEY(`day_iso`))",
+        "fields": [
+          {
+            "fieldPath": "dayIso",
+            "columnName": "day_iso",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "steps",
+            "columnName": "steps",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "distanceMeters",
+            "columnName": "distance_meters",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "activeCaloriesKcal",
+            "columnName": "active_calories_kcal",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "totalCaloriesKcal",
+            "columnName": "total_calories_kcal",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "basalCaloriesKcal",
+            "columnName": "basal_calories_kcal",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "elevationGainedMeters",
+            "columnName": "elevation_gained_meters",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "floorsClimbed",
+            "columnName": "floors_climbed",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "wheelchairPushes",
+            "columnName": "wheelchair_pushes",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "exerciseDurationMin",
+            "columnName": "exercise_duration_min",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "sleepDurationMin",
+            "columnName": "sleep_duration_min",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "mindfulnessDurationMin",
+            "columnName": "mindfulness_duration_min",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "hydrationMl",
+            "columnName": "hydration_ml",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "nutritionCaloriesKcal",
+            "columnName": "nutrition_calories_kcal",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "nutritionProteinGrams",
+            "columnName": "nutrition_protein_g",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "nutritionCarbsGrams",
+            "columnName": "nutrition_carbs_g",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "nutritionFatGrams",
+            "columnName": "nutrition_fat_g",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "restingHrBpm",
+            "columnName": "resting_hr_bpm",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "hrAvgBpm",
+            "columnName": "hr_avg_bpm",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "hrMinBpm",
+            "columnName": "hr_min_bpm",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "hrMaxBpm",
+            "columnName": "hr_max_bpm",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "hrvRmssdMs",
+            "columnName": "hrv_rmssd_ms",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "spo2Pct",
+            "columnName": "spo2_pct",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "respiratoryRateRpm",
+            "columnName": "respiratory_rate_rpm",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "skinTempDeltaC",
+            "columnName": "skin_temp_delta_c",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "weightKg",
+            "columnName": "weight_kg",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "bodyFatPct",
+            "columnName": "body_fat_pct",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "sourceOrigin",
+            "columnName": "source_origin",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "syncedAt",
+            "columnName": "synced_at",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "day_iso"
+          ]
+        }
+      },
+      {
+        "tableName": "hc_sleep_sessions",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `start_time_millis` INTEGER NOT NULL, `end_time_millis` INTEGER NOT NULL, `duration_min` INTEGER NOT NULL, `title` TEXT, `notes` TEXT, `stages_json` TEXT NOT NULL, `source_origin` TEXT, `deleted` INTEGER NOT NULL, `updated_at` INTEGER NOT NULL, `synced_at` INTEGER, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startTimeMillis",
+            "columnName": "start_time_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endTimeMillis",
+            "columnName": "end_time_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "durationMin",
+            "columnName": "duration_min",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "notes",
+            "columnName": "notes",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "stagesJson",
+            "columnName": "stages_json",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourceOrigin",
+            "columnName": "source_origin",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "deleted",
+            "columnName": "deleted",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "syncedAt",
+            "columnName": "synced_at",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_hc_sleep_sessions_start_time_millis",
+            "unique": false,
+            "columnNames": [
+              "start_time_millis"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_sleep_sessions_start_time_millis` ON `${TABLE_NAME}` (`start_time_millis`)"
+          }
+        ]
+      },
+      {
+        "tableName": "hc_exercise_sessions",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `start_time_millis` INTEGER NOT NULL, `end_time_millis` INTEGER NOT NULL, `exercise_type` TEXT NOT NULL, `title` TEXT, `notes` TEXT, `distance_meters` REAL, `active_calories_kcal` REAL, `avg_hr_bpm` REAL, `max_hr_bpm` REAL, `segment_count` INTEGER NOT NULL, `lap_count` INTEGER NOT NULL, `route_point_count` INTEGER NOT NULL, `source_origin` TEXT, `deleted` INTEGER NOT NULL, `updated_at` INTEGER NOT NULL, `synced_at` INTEGER, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startTimeMillis",
+            "columnName": "start_time_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endTimeMillis",
+            "columnName": "end_time_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "exerciseType",
+            "columnName": "exercise_type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "notes",
+            "columnName": "notes",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "distanceMeters",
+            "columnName": "distance_meters",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "activeCaloriesKcal",
+            "columnName": "active_calories_kcal",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "avgHrBpm",
+            "columnName": "avg_hr_bpm",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "maxHrBpm",
+            "columnName": "max_hr_bpm",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "segmentCount",
+            "columnName": "segment_count",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lapCount",
+            "columnName": "lap_count",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "routePointCount",
+            "columnName": "route_point_count",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourceOrigin",
+            "columnName": "source_origin",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "deleted",
+            "columnName": "deleted",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "syncedAt",
+            "columnName": "synced_at",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_hc_exercise_sessions_start_time_millis",
+            "unique": false,
+            "columnNames": [
+              "start_time_millis"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_exercise_sessions_start_time_millis` ON `${TABLE_NAME}` (`start_time_millis`)"
+          }
+        ]
+      },
+      {
+        "tableName": "hc_samples",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`record_type` TEXT NOT NULL, `recorded_at_millis` INTEGER NOT NULL, `end_time_millis` INTEGER, `value` REAL NOT NULL, `unit` TEXT NOT NULL, `source_id` TEXT NOT NULL, `source_origin` TEXT, `metadata_json` TEXT, `synced_at` INTEGER, PRIMARY KEY(`record_type`, `recorded_at_millis`, `source_id`))",
+        "fields": [
+          {
+            "fieldPath": "recordType",
+            "columnName": "record_type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "recordedAtMillis",
+            "columnName": "recorded_at_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endTimeMillis",
+            "columnName": "end_time_millis",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "value",
+            "columnName": "value",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "unit",
+            "columnName": "unit",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourceOrigin",
+            "columnName": "source_origin",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "metadataJson",
+            "columnName": "metadata_json",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "syncedAt",
+            "columnName": "synced_at",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "record_type",
+            "recorded_at_millis",
+            "source_id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_hc_samples_source_id",
+            "unique": false,
+            "columnNames": [
+              "source_id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_samples_source_id` ON `${TABLE_NAME}` (`source_id`)"
+          },
+          {
+            "name": "index_hc_samples_synced_at",
+            "unique": false,
+            "columnNames": [
+              "synced_at"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_samples_synced_at` ON `${TABLE_NAME}` (`synced_at`)"
+          }
+        ]
+      },
+      {
+        "tableName": "hc_medical_resources",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `medical_resource_type` INTEGER NOT NULL, `medical_resource_type_label` TEXT NOT NULL, `data_source_id` TEXT NOT NULL, `data_source_name` TEXT, `data_source_package` TEXT, `fhir_version` TEXT NOT NULL, `fhir_resource_type` INTEGER NOT NULL, `fhir_resource_type_label` TEXT NOT NULL, `fhir_resource_id` TEXT NOT NULL, `fhir_json` TEXT NOT NULL, `fetched_at_millis` INTEGER NOT NULL, `updated_at` INTEGER NOT NULL, `synced_at` INTEGER, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "medicalResourceType",
+            "columnName": "medical_resource_type",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "medicalResourceTypeLabel",
+            "columnName": "medical_resource_type_label",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dataSourceId",
+            "columnName": "data_source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dataSourceName",
+            "columnName": "data_source_name",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "dataSourcePackage",
+            "columnName": "data_source_package",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "fhirVersion",
+            "columnName": "fhir_version",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fhirResourceType",
+            "columnName": "fhir_resource_type",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fhirResourceTypeLabel",
+            "columnName": "fhir_resource_type_label",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fhirResourceId",
+            "columnName": "fhir_resource_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fhirJson",
+            "columnName": "fhir_json",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fetchedAtMillis",
+            "columnName": "fetched_at_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "syncedAt",
+            "columnName": "synced_at",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_hc_medical_resources_medical_resource_type",
+            "unique": false,
+            "columnNames": [
+              "medical_resource_type"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_medical_resources_medical_resource_type` ON `${TABLE_NAME}` (`medical_resource_type`)"
+          },
+          {
+            "name": "index_hc_medical_resources_synced_at",
+            "unique": false,
+            "columnNames": [
+              "synced_at"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hc_medical_resources_synced_at` ON `${TABLE_NAME}` (`synced_at`)"
+          }
+        ]
+      },
+      {
+        "tableName": "hc_pending_sample_deletes",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `deleted_at` INTEGER NOT NULL, PRIMARY KEY(`source_id`))",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deletedAt",
+            "columnName": "deleted_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id"
+          ]
+        }
+      },
+      {
+        "tableName": "hc_change_tokens",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`record_type` TEXT NOT NULL, `token` TEXT, `updated_at_millis` INTEGER NOT NULL, `historic_backfilled_at_millis` INTEGER, `last_error` TEXT, PRIMARY KEY(`record_type`))",
+        "fields": [
+          {
+            "fieldPath": "recordType",
+            "columnName": "record_type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "token",
+            "columnName": "token",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "updatedAtMillis",
+            "columnName": "updated_at_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "historicBackfilledAtMillis",
+            "columnName": "historic_backfilled_at_millis",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastError",
+            "columnName": "last_error",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "record_type"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '1f36fb64df106aedbdf4c6383f9231ed')"
+    ]
+  }
+}

@@ -1,0 +1,1023 @@
+{
+ "version": 1,
+ "source": "Hand-curated for Pewceps; names follow NIH DSLD ingredient naming (CC0). hc = Health Connect NutritionRecord field.",
+ "ingredients": [
+  {
+   "id": "caffeine",
+   "name": "Caffeine",
+   "unit": "mg",
+   "hc": "caffeine",
+   "aliases": [
+    "caffeine anhydrous",
+    "coffee bean extract",
+    "guarana caffeine"
+   ]
+  },
+  {
+   "id": "vitamin-a",
+   "name": "Vitamin A",
+   "unit": "mcg",
+   "hc": "vitaminA",
+   "iuMcg": 0.3,
+   "aliases": [
+    "retinol",
+    "retinyl palmitate"
+   ]
+  },
+  {
+   "id": "beta-carotene",
+   "name": "Beta-carotene",
+   "unit": "mg",
+   "aliases": [
+    "provitamin A"
+   ]
+  },
+  {
+   "id": "vitamin-b1",
+   "name": "Vitamin B1",
+   "unit": "mg",
+   "hc": "thiamin",
+   "aliases": [
+    "thiamin",
+    "thiamine"
+   ]
+  },
+  {
+   "id": "vitamin-b2",
+   "name": "Vitamin B2",
+   "unit": "mg",
+   "hc": "riboflavin",
+   "aliases": [
+    "riboflavin"
+   ]
+  },
+  {
+   "id": "vitamin-b3",
+   "name": "Vitamin B3",
+   "unit": "mg",
+   "hc": "niacin",
+   "aliases": [
+    "niacin",
+    "niacinamide",
+    "nicotinamide"
+   ]
+  },
+  {
+   "id": "vitamin-b5",
+   "name": "Vitamin B5",
+   "unit": "mg",
+   "hc": "pantothenicAcid",
+   "aliases": [
+    "pantothenic acid",
+    "calcium pantothenate"
+   ]
+  },
+  {
+   "id": "vitamin-b6",
+   "name": "Vitamin B6",
+   "unit": "mg",
+   "hc": "vitaminB6",
+   "aliases": [
+    "pyridoxine",
+    "pyridoxal 5-phosphate",
+    "P5P"
+   ]
+  },
+  {
+   "id": "vitamin-b7",
+   "name": "Biotin",
+   "unit": "mcg",
+   "hc": "biotin",
+   "aliases": [
+    "vitamin B7",
+    "vitamin H"
+   ]
+  },
+  {
+   "id": "folate",
+   "name": "Folate",
+   "unit": "mcg",
+   "hc": "folate",
+   "aliases": [
+    "vitamin B9",
+    "methylfolate",
+    "5-MTHF"
+   ]
+  },
+  {
+   "id": "folic-acid",
+   "name": "Folic acid",
+   "unit": "mcg",
+   "hc": "folicAcid"
+  },
+  {
+   "id": "vitamin-b12",
+   "name": "Vitamin B12",
+   "unit": "mcg",
+   "hc": "vitaminB12",
+   "aliases": [
+    "cobalamin",
+    "methylcobalamin",
+    "cyanocobalamin"
+   ]
+  },
+  {
+   "id": "vitamin-c",
+   "name": "Vitamin C",
+   "unit": "mg",
+   "hc": "vitaminC",
+   "aliases": [
+    "ascorbic acid",
+    "sodium ascorbate"
+   ]
+  },
+  {
+   "id": "vitamin-d3",
+   "name": "Vitamin D3",
+   "unit": "IU",
+   "hc": "vitaminD",
+   "iuMcg": 0.025,
+   "aliases": [
+    "cholecalciferol",
+    "vitamin D"
+   ]
+  },
+  {
+   "id": "vitamin-d2",
+   "name": "Vitamin D2",
+   "unit": "IU",
+   "hc": "vitaminD",
+   "iuMcg": 0.025,
+   "aliases": [
+    "ergocalciferol"
+   ]
+  },
+  {
+   "id": "vitamin-e",
+   "name": "Vitamin E",
+   "unit": "mg",
+   "hc": "vitaminE",
+   "iuMcg": 0.67,
+   "aliases": [
+    "tocopherol",
+    "d-alpha tocopherol"
+   ]
+  },
+  {
+   "id": "vitamin-k1",
+   "name": "Vitamin K1",
+   "unit": "mcg",
+   "hc": "vitaminK",
+   "aliases": [
+    "phylloquinone"
+   ]
+  },
+  {
+   "id": "vitamin-k2",
+   "name": "Vitamin K2",
+   "unit": "mcg",
+   "hc": "vitaminK",
+   "aliases": [
+    "menaquinone",
+    "MK-7"
+   ]
+  },
+  {
+   "id": "calcium",
+   "name": "Calcium",
+   "unit": "mg",
+   "hc": "calcium",
+   "aliases": [
+    "calcium carbonate",
+    "calcium citrate"
+   ]
+  },
+  {
+   "id": "magnesium",
+   "name": "Magnesium",
+   "unit": "mg",
+   "hc": "magnesium",
+   "aliases": [
+    "magnesium glycinate",
+    "magnesium citrate",
+    "magnesium oxide"
+   ]
+  },
+  {
+   "id": "zinc",
+   "name": "Zinc",
+   "unit": "mg",
+   "hc": "zinc",
+   "aliases": [
+    "zinc gluconate",
+    "zinc picolinate"
+   ]
+  },
+  {
+   "id": "iron",
+   "name": "Iron",
+   "unit": "mg",
+   "hc": "iron",
+   "aliases": [
+    "ferrous sulfate",
+    "ferrous bisglycinate"
+   ]
+  },
+  {
+   "id": "potassium",
+   "name": "Potassium",
+   "unit": "mg",
+   "hc": "potassium",
+   "aliases": [
+    "potassium citrate"
+   ]
+  },
+  {
+   "id": "sodium",
+   "name": "Sodium",
+   "unit": "mg",
+   "hc": "sodium",
+   "aliases": [
+    "salt",
+    "sodium chloride"
+   ]
+  },
+  {
+   "id": "chloride",
+   "name": "Chloride",
+   "unit": "mg",
+   "hc": "chloride"
+  },
+  {
+   "id": "phosphorus",
+   "name": "Phosphorus",
+   "unit": "mg",
+   "hc": "phosphorus",
+   "aliases": [
+    "phosphate"
+   ]
+  },
+  {
+   "id": "iodine",
+   "name": "Iodine",
+   "unit": "mcg",
+   "hc": "iodine",
+   "aliases": [
+    "potassium iodide",
+    "kelp"
+   ]
+  },
+  {
+   "id": "selenium",
+   "name": "Selenium",
+   "unit": "mcg",
+   "hc": "selenium",
+   "aliases": [
+    "selenomethionine"
+   ]
+  },
+  {
+   "id": "copper",
+   "name": "Copper",
+   "unit": "mg",
+   "hc": "copper"
+  },
+  {
+   "id": "manganese",
+   "name": "Manganese",
+   "unit": "mg",
+   "hc": "manganese"
+  },
+  {
+   "id": "chromium",
+   "name": "Chromium",
+   "unit": "mcg",
+   "hc": "chromium",
+   "aliases": [
+    "chromium picolinate"
+   ]
+  },
+  {
+   "id": "molybdenum",
+   "name": "Molybdenum",
+   "unit": "mcg",
+   "hc": "molybdenum"
+  },
+  {
+   "id": "boron",
+   "name": "Boron",
+   "unit": "mg"
+  },
+  {
+   "id": "silica",
+   "name": "Silica",
+   "unit": "mg",
+   "aliases": [
+    "silicon"
+   ]
+  },
+  {
+   "id": "protein",
+   "name": "Protein",
+   "unit": "g",
+   "hc": "protein",
+   "aliases": [
+    "whey protein",
+    "plant protein"
+   ]
+  },
+  {
+   "id": "carbohydrate",
+   "name": "Carbohydrates",
+   "unit": "g",
+   "hc": "totalCarbohydrate",
+   "aliases": [
+    "carbs",
+    "maltodextrin",
+    "dextrose"
+   ]
+  },
+  {
+   "id": "sugar",
+   "name": "Sugar",
+   "unit": "g",
+   "hc": "sugar"
+  },
+  {
+   "id": "fiber",
+   "name": "Dietary fiber",
+   "unit": "g",
+   "hc": "dietaryFiber",
+   "aliases": [
+    "psyllium",
+    "inulin"
+   ]
+  },
+  {
+   "id": "fat",
+   "name": "Total fat",
+   "unit": "g",
+   "hc": "totalFat"
+  },
+  {
+   "id": "saturated-fat",
+   "name": "Saturated fat",
+   "unit": "g",
+   "hc": "saturatedFat"
+  },
+  {
+   "id": "polyunsaturated-fat",
+   "name": "Polyunsaturated fat",
+   "unit": "g",
+   "hc": "polyunsaturatedFat"
+  },
+  {
+   "id": "monounsaturated-fat",
+   "name": "Monounsaturated fat",
+   "unit": "g",
+   "hc": "monounsaturatedFat"
+  },
+  {
+   "id": "cholesterol",
+   "name": "Cholesterol",
+   "unit": "mg",
+   "hc": "cholesterol"
+  },
+  {
+   "id": "energy",
+   "name": "Calories",
+   "unit": "kcal",
+   "hc": "energy",
+   "aliases": [
+    "energy",
+    "kcal"
+   ]
+  },
+  {
+   "id": "omega-3",
+   "name": "Omega-3 (total)",
+   "unit": "mg",
+   "aliases": [
+    "fish oil",
+    "n-3 fatty acids"
+   ]
+  },
+  {
+   "id": "epa",
+   "name": "EPA",
+   "unit": "mg",
+   "aliases": [
+    "eicosapentaenoic acid"
+   ]
+  },
+  {
+   "id": "dha",
+   "name": "DHA",
+   "unit": "mg",
+   "aliases": [
+    "docosahexaenoic acid"
+   ]
+  },
+  {
+   "id": "ala",
+   "name": "ALA",
+   "unit": "mg",
+   "aliases": [
+    "alpha-linolenic acid",
+    "flaxseed oil"
+   ]
+  },
+  {
+   "id": "omega-6",
+   "name": "Omega-6",
+   "unit": "mg",
+   "aliases": [
+    "GLA",
+    "gamma-linolenic acid"
+   ]
+  },
+  {
+   "id": "creatine",
+   "name": "Creatine",
+   "unit": "g",
+   "aliases": [
+    "creatine monohydrate",
+    "creatine HCl"
+   ]
+  },
+  {
+   "id": "beta-alanine",
+   "name": "Beta-alanine",
+   "unit": "g"
+  },
+  {
+   "id": "l-citrulline",
+   "name": "L-citrulline",
+   "unit": "g",
+   "aliases": [
+    "citrulline",
+    "citrulline malate"
+   ]
+  },
+  {
+   "id": "l-arginine",
+   "name": "L-arginine",
+   "unit": "g",
+   "aliases": [
+    "arginine",
+    "arginine AKG"
+   ]
+  },
+  {
+   "id": "l-carnitine",
+   "name": "L-carnitine",
+   "unit": "g",
+   "aliases": [
+    "carnitine",
+    "L-carnitine L-tartrate",
+    "acetyl-L-carnitine",
+    "ALCAR"
+   ]
+  },
+  {
+   "id": "l-glutamine",
+   "name": "L-glutamine",
+   "unit": "g",
+   "aliases": [
+    "glutamine"
+   ]
+  },
+  {
+   "id": "l-theanine",
+   "name": "L-theanine",
+   "unit": "mg",
+   "aliases": [
+    "theanine"
+   ]
+  },
+  {
+   "id": "l-tyrosine",
+   "name": "L-tyrosine",
+   "unit": "mg",
+   "aliases": [
+    "tyrosine"
+   ]
+  },
+  {
+   "id": "l-leucine",
+   "name": "L-leucine",
+   "unit": "g",
+   "aliases": [
+    "leucine"
+   ]
+  },
+  {
+   "id": "l-isoleucine",
+   "name": "L-isoleucine",
+   "unit": "g",
+   "aliases": [
+    "isoleucine"
+   ]
+  },
+  {
+   "id": "l-valine",
+   "name": "L-valine",
+   "unit": "g",
+   "aliases": [
+    "valine"
+   ]
+  },
+  {
+   "id": "bcaa",
+   "name": "BCAA",
+   "unit": "g",
+   "aliases": [
+    "branched-chain amino acids"
+   ]
+  },
+  {
+   "id": "eaa",
+   "name": "EAA",
+   "unit": "g",
+   "aliases": [
+    "essential amino acids"
+   ]
+  },
+  {
+   "id": "l-lysine",
+   "name": "L-lysine",
+   "unit": "mg",
+   "aliases": [
+    "lysine"
+   ]
+  },
+  {
+   "id": "glycine",
+   "name": "Glycine",
+   "unit": "g"
+  },
+  {
+   "id": "taurine",
+   "name": "Taurine",
+   "unit": "mg"
+  },
+  {
+   "id": "betaine",
+   "name": "Betaine",
+   "unit": "g",
+   "aliases": [
+    "betaine anhydrous",
+    "TMG"
+   ]
+  },
+  {
+   "id": "hmb",
+   "name": "HMB",
+   "unit": "g",
+   "aliases": [
+    "beta-hydroxy beta-methylbutyrate"
+   ]
+  },
+  {
+   "id": "nac",
+   "name": "NAC",
+   "unit": "mg",
+   "aliases": [
+    "N-acetyl cysteine"
+   ]
+  },
+  {
+   "id": "alpha-gpc",
+   "name": "Alpha-GPC",
+   "unit": "mg"
+  },
+  {
+   "id": "choline",
+   "name": "Choline",
+   "unit": "mg",
+   "aliases": [
+    "choline bitartrate"
+   ]
+  },
+  {
+   "id": "inositol",
+   "name": "Inositol",
+   "unit": "mg",
+   "aliases": [
+    "myo-inositol"
+   ]
+  },
+  {
+   "id": "agmatine",
+   "name": "Agmatine",
+   "unit": "mg",
+   "aliases": [
+    "agmatine sulfate"
+   ]
+  },
+  {
+   "id": "nitrate",
+   "name": "Nitrate",
+   "unit": "mg",
+   "aliases": [
+    "beetroot extract"
+   ]
+  },
+  {
+   "id": "electrolytes",
+   "name": "Electrolytes",
+   "unit": "mg"
+  },
+  {
+   "id": "collagen",
+   "name": "Collagen",
+   "unit": "g",
+   "aliases": [
+    "collagen peptides",
+    "hydrolyzed collagen"
+   ]
+  },
+  {
+   "id": "hyaluronic-acid",
+   "name": "Hyaluronic acid",
+   "unit": "mg"
+  },
+  {
+   "id": "glucosamine",
+   "name": "Glucosamine",
+   "unit": "mg",
+   "aliases": [
+    "glucosamine sulfate"
+   ]
+  },
+  {
+   "id": "chondroitin",
+   "name": "Chondroitin",
+   "unit": "mg"
+  },
+  {
+   "id": "msm",
+   "name": "MSM",
+   "unit": "mg",
+   "aliases": [
+    "methylsulfonylmethane"
+   ]
+  },
+  {
+   "id": "coq10",
+   "name": "CoQ10",
+   "unit": "mg",
+   "aliases": [
+    "coenzyme Q10",
+    "ubiquinol",
+    "ubiquinone"
+   ]
+  },
+  {
+   "id": "alpha-lipoic-acid",
+   "name": "Alpha-lipoic acid",
+   "unit": "mg",
+   "aliases": [
+    "ALA (lipoic)"
+   ]
+  },
+  {
+   "id": "resveratrol",
+   "name": "Resveratrol",
+   "unit": "mg"
+  },
+  {
+   "id": "quercetin",
+   "name": "Quercetin",
+   "unit": "mg"
+  },
+  {
+   "id": "curcumin",
+   "name": "Curcumin",
+   "unit": "mg",
+   "aliases": [
+    "turmeric extract"
+   ]
+  },
+  {
+   "id": "piperine",
+   "name": "Piperine",
+   "unit": "mg",
+   "aliases": [
+    "black pepper extract",
+    "BioPerine"
+   ]
+  },
+  {
+   "id": "ashwagandha",
+   "name": "Ashwagandha",
+   "unit": "mg",
+   "aliases": [
+    "withania somnifera",
+    "KSM-66"
+   ]
+  },
+  {
+   "id": "rhodiola",
+   "name": "Rhodiola",
+   "unit": "mg",
+   "aliases": [
+    "rhodiola rosea"
+   ]
+  },
+  {
+   "id": "ginseng",
+   "name": "Ginseng",
+   "unit": "mg",
+   "aliases": [
+    "panax ginseng"
+   ]
+  },
+  {
+   "id": "tongkat-ali",
+   "name": "Tongkat ali",
+   "unit": "mg",
+   "aliases": [
+    "eurycoma longifolia"
+   ]
+  },
+  {
+   "id": "fenugreek",
+   "name": "Fenugreek",
+   "unit": "mg"
+  },
+  {
+   "id": "shilajit",
+   "name": "Shilajit",
+   "unit": "mg"
+  },
+  {
+   "id": "maca",
+   "name": "Maca",
+   "unit": "mg"
+  },
+  {
+   "id": "tribulus",
+   "name": "Tribulus",
+   "unit": "mg",
+   "aliases": [
+    "tribulus terrestris"
+   ]
+  },
+  {
+   "id": "ginkgo",
+   "name": "Ginkgo biloba",
+   "unit": "mg"
+  },
+  {
+   "id": "bacopa",
+   "name": "Bacopa",
+   "unit": "mg",
+   "aliases": [
+    "brahmi",
+    "bacopa monnieri"
+   ]
+  },
+  {
+   "id": "lions-mane",
+   "name": "Lion's mane",
+   "unit": "mg",
+   "aliases": [
+    "hericium erinaceus"
+   ]
+  },
+  {
+   "id": "reishi",
+   "name": "Reishi",
+   "unit": "mg"
+  },
+  {
+   "id": "cordyceps",
+   "name": "Cordyceps",
+   "unit": "mg"
+  },
+  {
+   "id": "green-tea-extract",
+   "name": "Green tea extract",
+   "unit": "mg",
+   "aliases": [
+    "EGCG"
+   ]
+  },
+  {
+   "id": "garcinia",
+   "name": "Garcinia cambogia",
+   "unit": "mg",
+   "aliases": [
+    "HCA"
+   ]
+  },
+  {
+   "id": "berberine",
+   "name": "Berberine",
+   "unit": "mg"
+  },
+  {
+   "id": "cinnamon",
+   "name": "Cinnamon extract",
+   "unit": "mg"
+  },
+  {
+   "id": "moringa",
+   "name": "Moringa",
+   "unit": "mg"
+  },
+  {
+   "id": "spirulina",
+   "name": "Spirulina",
+   "unit": "g"
+  },
+  {
+   "id": "chlorella",
+   "name": "Chlorella",
+   "unit": "g"
+  },
+  {
+   "id": "probiotics",
+   "name": "Probiotics",
+   "unit": "CFU",
+   "aliases": [
+    "lactobacillus",
+    "bifidobacterium"
+   ]
+  },
+  {
+   "id": "prebiotics",
+   "name": "Prebiotics",
+   "unit": "g",
+   "aliases": [
+    "FOS",
+    "GOS"
+   ]
+  },
+  {
+   "id": "digestive-enzymes",
+   "name": "Digestive enzymes",
+   "unit": "mg"
+  },
+  {
+   "id": "melatonin",
+   "name": "Melatonin",
+   "unit": "mg"
+  },
+  {
+   "id": "gaba",
+   "name": "GABA",
+   "unit": "mg"
+  },
+  {
+   "id": "5-htp",
+   "name": "5-HTP",
+   "unit": "mg"
+  },
+  {
+   "id": "valerian",
+   "name": "Valerian",
+   "unit": "mg"
+  },
+  {
+   "id": "chamomile",
+   "name": "Chamomile",
+   "unit": "mg"
+  },
+  {
+   "id": "saffron",
+   "name": "Saffron",
+   "unit": "mg"
+  },
+  {
+   "id": "lutein",
+   "name": "Lutein",
+   "unit": "mg"
+  },
+  {
+   "id": "zeaxanthin",
+   "name": "Zeaxanthin",
+   "unit": "mg"
+  },
+  {
+   "id": "astaxanthin",
+   "name": "Astaxanthin",
+   "unit": "mg"
+  },
+  {
+   "id": "lycopene",
+   "name": "Lycopene",
+   "unit": "mg"
+  },
+  {
+   "id": "grape-seed",
+   "name": "Grape seed extract",
+   "unit": "mg"
+  },
+  {
+   "id": "elderberry",
+   "name": "Elderberry",
+   "unit": "mg"
+  },
+  {
+   "id": "echinacea",
+   "name": "Echinacea",
+   "unit": "mg"
+  },
+  {
+   "id": "garlic",
+   "name": "Garlic extract",
+   "unit": "mg",
+   "aliases": [
+    "allicin"
+   ]
+  },
+  {
+   "id": "ginger",
+   "name": "Ginger extract",
+   "unit": "mg"
+  },
+  {
+   "id": "amla",
+   "name": "Amla",
+   "unit": "mg",
+   "aliases": [
+    "indian gooseberry"
+   ]
+  },
+  {
+   "id": "triphala",
+   "name": "Triphala",
+   "unit": "mg"
+  },
+  {
+   "id": "giloy",
+   "name": "Giloy",
+   "unit": "mg",
+   "aliases": [
+    "guduchi",
+    "tinospora"
+   ]
+  },
+  {
+   "id": "tulsi",
+   "name": "Tulsi",
+   "unit": "mg",
+   "aliases": [
+    "holy basil"
+   ]
+  },
+  {
+   "id": "neem",
+   "name": "Neem",
+   "unit": "mg"
+  },
+  {
+   "id": "dhea",
+   "name": "DHEA",
+   "unit": "mg"
+  },
+  {
+   "id": "saw-palmetto",
+   "name": "Saw palmetto",
+   "unit": "mg"
+  },
+  {
+   "id": "yohimbine",
+   "name": "Yohimbine",
+   "unit": "mg"
+  },
+  {
+   "id": "synephrine",
+   "name": "Synephrine",
+   "unit": "mg",
+   "aliases": [
+    "bitter orange"
+   ]
+  },
+  {
+   "id": "theobromine",
+   "name": "Theobromine",
+   "unit": "mg"
+  },
+  {
+   "id": "huperzine",
+   "name": "Huperzine A",
+   "unit": "mcg"
+  },
+  {
+   "id": "dmae",
+   "name": "DMAE",
+   "unit": "mg"
+  },
+  {
+   "id": "citicoline",
+   "name": "Citicoline",
+   "unit": "mg",
+   "aliases": [
+    "CDP-choline"
+   ]
+  }
+ ]
+}

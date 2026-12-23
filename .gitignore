@@ -1,0 +1,19 @@
+.DS_Store
+
+# Gradle / Android
+local.properties
+keystore.properties
+*.jks
+build/
+.gradle/
+.kotlin/
+.idea/
+captures/
+
+# Third-party data kept out of the public repo (licence or permission pending)
+server/data/INDB_*.xlsx
+tool/exercise-seed/sources/repdb/
+feature/workouts/src/main/assets/exercises/img/
+docs/design/inspiration/
+core/ui/src/main/res/drawable-nodpi/ic_app_bmt.png
+core/ui/src/main/res/drawable-nodpi/ic_app_fitnotes.png

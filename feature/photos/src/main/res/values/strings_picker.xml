@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pose picker on Photos home: segmented control, Pose button, grouped sheet. -->
+    <string name="pose_button">Pose</string>
+    <string name="pose_button_selected">Pose: %1$s</string>
+    <string name="pose_button_description">Pose, %1$s. Change</string>
+    <string name="pose_button_none">all poses</string>
+    <string name="pose_clear_description">Clear pose filter</string>
+    <string name="pose_sheet_title">Pose</string>
+    <string name="pose_sheet_all">All poses</string>
+    <string name="pose_sheet_all_body">All body poses</string>
+    <string name="pose_sheet_all_skin">All skin poses</string>
+    <string name="pose_sheet_unlabelled">Unlabelled</string>
+    <string name="pose_region_full_body">Full body</string>
+    <string name="pose_region_upper">Upper</string>
+    <string name="pose_region_lower">Lower</string>
+    <string name="pose_region_face">Face</string>
+    <!-- Count, latest date. -->
+    <string name="pose_tile_meta">%1$d · %2$s</string>
+    <string name="pose_tile_none">None yet</string>
+    <!-- Spoken: pose, count, latest date. -->
+    <string name="pose_tile_description">%1$s, %2$d photos, latest %3$s</string>
+    <string name="pose_tile_description_none">%1$s, no photos yet</string>
+    <string name="pose_tile_description_count">%1$s, %2$d photos</string>
+    <string name="menu_more_description">More</string>
+    <string name="menu_checkin_settings">Check-in settings</string>
+</resources>

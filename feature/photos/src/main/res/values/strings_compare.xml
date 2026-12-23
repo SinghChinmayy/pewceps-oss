@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compare (design m3b section 4). The middle dot in the pills is part of the copy. -->
+    <string name="compare_title">Compare</string>
+    <string name="compare_before">Before</string>
+    <string name="compare_after">After</string>
+
+    <string name="compare_pose_chip_description">Pose, %1$s. Change pose</string>
+
+    <string name="compare_mode_group">View</string>
+    <string name="compare_mode_slide">Slide</string>
+    <string name="compare_mode_side_by_side">Side by side</string>
+
+    <string name="compare_milestone_group">Compare to</string>
+    <string name="compare_milestone_first">First</string>
+    <string name="compare_milestone_one_year">1 year</string>
+    <string name="compare_milestone_six_months">6 months</string>
+    <string name="compare_milestone_days_90">90 days</string>
+    <string name="compare_milestone_days_60">60 days</string>
+    <string name="compare_milestone_days_30">30 days</string>
+    <!-- Spoken form of a dimmed chip: its label, then why it cannot be chosen. -->
+    <string name="compare_milestone_unavailable">%1$s, no photo near this date</string>
+
+    <plurals name="compare_days_apart">
+        <item quantity="one">%d day apart</item>
+        <item quantity="other">%d days apart</item>
+    </plurals>
+
+    <!-- Pills on the photos: "Before · 10 Oct". Spoken: "Before, 10 October" (the date text as shown). -->
+    <string name="compare_pill_before">Before · %1$s</string>
+    <string name="compare_pill_after">After · %1$s</string>
+    <string name="compare_pill_before_spoken">Before, %1$s</string>
+    <string name="compare_pill_after_spoken">After, %1$s</string>
+    <string name="compare_show_before">Show before</string>
+    <string name="compare_show_after">Show after</string>
+
+    <string name="compare_divider">Compare divider</string>
+    <string name="compare_divider_percent">%1$d percent</string>
+
+    <!-- Tiles under the controls open the picker. -->
+    <string name="compare_tile_description">%1$s photo, %2$s. Change</string>
+    <string name="compare_picker_before">Before photo</string>
+    <string name="compare_picker_after">After photo</string>
+    <string name="compare_picker_used_by_other">Already used as the %1$s photo</string>
+
+    <string name="compare_empty_title">Two photos needed</string>
+    <string name="compare_empty_one">You have 1 %1$s photo. Take or import one more to compare.</string>
+    <string name="compare_empty_none">You have no %1$s photos. Take or import two to compare.</string>
+    <string name="compare_take_photo">Take photo</string>
+    <string name="compare_import">Import</string>
+
+    <string name="compare_missing_photo">One photo is missing on this phone.</string>
+
+    <!-- Entry points. -->
+    <string name="compare_action">Compare</string>
+    <string name="compare_detail_row_spoken">Compare with other photos of this pose</string>
+</resources>

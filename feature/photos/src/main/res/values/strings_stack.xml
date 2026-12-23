@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stack mode on Photos home: same-pose photos of one day fold into one tile. -->
+    <string name="stack_chip_label">Stack</string>
+    <string name="stack_toggle_description">Stack same pose and day</string>
+    <string name="stack_state_on">on</string>
+    <string name="stack_state_off">off</string>
+    <!-- Pose (spoken), photo count (always 2 or more), day, "stacked". -->
+    <string name="stack_tile_description">%1$s, %2$d photos, %3$s, stacked</string>
+    <string name="stack_tile_action">Open stack</string>
+    <!-- Sheet title: pose name, day. -->
+    <string name="stack_sheet_title">%1$s · %2$s</string>
+</resources>

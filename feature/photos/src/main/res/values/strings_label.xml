@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Label photos: delete (design m3 3.2 selection row, 4.2 confirm dialog). -->
+    <string name="label_delete_action">Delete</string>
+    <string name="label_delete_cancel">Cancel</string>
+    <plurals name="label_delete_title">
+        <item quantity="one">Delete this photo?</item>
+        <item quantity="other">Delete %d photos?</item>
+    </plurals>
+    <plurals name="label_delete_body">
+        <item quantity="one">It will be removed from this phone. This can\'t be undone.</item>
+        <item quantity="other">They will be removed from this phone. This can\'t be undone.</item>
+    </plurals>
+    <plurals name="label_deleted">
+        <item quantity="one">Deleted %d photo</item>
+        <item quantity="other">Deleted %d photos</item>
+    </plurals>
+    <string name="label_delete_failed">Couldn\'t delete. Try again.</string>
+</resources>

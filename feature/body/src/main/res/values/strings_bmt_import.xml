@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bmt_import_title">Import from BMT</string>
+    <string name="bmt_import_intro_title">Body Measurement Tracker CSV</string>
+    <string name="bmt_import_intro_body">Import measurement history exported from Body Measurement Tracker (BMT). Values are converted to your saved units automatically.</string>
+    <string name="bmt_import_choose_file">Choose CSV file</string>
+    <string name="bmt_import_choose_another">Choose another file</string>
+    <string name="bmt_import_parsing">Reading BMT export…</string>
+    <string name="bmt_import_importing">Importing measurements…</string>
+    <string name="bmt_import_section_summary">Export summary</string>
+    <string name="bmt_import_section_options">Options</string>
+    <string name="bmt_import_section_sites">Measurements found</string>
+    <string name="bmt_import_overwrite_title">Overwrite existing entries</string>
+    <string name="bmt_import_profile_title">Fill missing profile details</string>
+    <string name="bmt_import_done_title">Import complete</string>
+    <string name="bmt_import_done_button">Done</string>
+    <string name="bmt_import_retry_button">Choose another file</string>
+    <plurals name="bmt_import_action_count">
+        <item quantity="one">Import %d measurement</item>
+        <item quantity="other">Import %d measurements</item>
+    </plurals>
+    <string name="bmt_import_action_profile_only">Update profile</string>
+    <string name="bmt_import_action_nothing">Nothing new to import</string>
+</resources>

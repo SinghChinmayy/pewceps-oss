@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="create_exercise_title">New exercise</string>
+    <string name="create_exercise_close">Close</string>
+    <string name="create_exercise_save">Save</string>
+
+    <string name="create_exercise_name_label">Name</string>
+    <string name="create_exercise_name_hint">For example, Cable fly</string>
+    <string name="create_exercise_name_duplicate">You already have an exercise called %1$s</string>
+    <string name="create_exercise_name_too_long">Use %1$d characters or fewer</string>
+
+    <string name="create_exercise_equipment_label">Equipment</string>
+    <string name="create_exercise_muscle_label">Main muscle</string>
+    <string name="create_exercise_other_muscles_label">Other muscles</string>
+    <string name="create_exercise_none">None</string>
+    <string name="create_exercise_choose">Choose</string>
+
+    <string name="create_exercise_log_type_heading">How you log it</string>
+
+    <string name="create_exercise_log_weight_reps">Weight and reps</string>
+    <string name="create_exercise_log_weight_reps_example">Bench press: 60 kg × 8</string>
+    <string name="create_exercise_log_bodyweight_reps">Bodyweight reps</string>
+    <string name="create_exercise_log_bodyweight_reps_example">Push-ups: 15 reps, add weight if you use it</string>
+    <string name="create_exercise_log_assisted_reps">Assisted</string>
+    <string name="create_exercise_log_assisted_reps_example">Assisted pull-up: 20 kg help × 8</string>
+    <string name="create_exercise_log_duration">Time</string>
+    <string name="create_exercise_log_duration_example">Plank: 1:00</string>
+    <string name="create_exercise_log_distance_duration">Distance and time</string>
+    <string name="create_exercise_log_distance_duration_example">Run: 5 km in 25:00</string>
+
+    <string name="create_exercise_save_failed">Could not save. Try again.</string>
+
+    <string name="create_exercise_discard_title">Discard this exercise?</string>
+    <string name="create_exercise_discard_body">What you entered will be lost.</string>
+    <string name="create_exercise_discard_confirm">Discard</string>
+    <string name="create_exercise_discard_keep">Keep editing</string>
+</resources>

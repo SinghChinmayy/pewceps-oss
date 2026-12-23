@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Workouts home -->
+    <string name="routines_section_title">Routines</string>
+    <string name="routines_see_all">See all</string>
+    <string name="routines_new">New routine</string>
+    <string name="routines_card_no_exercises">No exercises yet</string>
+    <string name="routines_empty_title">No routines yet</string>
+    <string name="routines_empty_body">Build a routine once, then start it any time.</string>
+
+    <!-- All routines -->
+    <string name="routines_all_title">Routines</string>
+    <string name="routines_back">Back</string>
+    <string name="routines_add">Add</string>
+    <string name="routines_edit">Edit</string>
+    <string name="routines_done">Done</string>
+    <string name="routines_search_hint">Search routines</string>
+    <string name="routines_search_clear">Clear search</string>
+    <string name="routines_loading">Loading routines</string>
+    <string name="routines_no_results_title">No routines match</string>
+    <string name="routines_no_results_body">Try another name.</string>
+    <string name="routines_no_folder">No folder</string>
+    <plurals name="routines_folder_count">
+        <item quantity="one">%d routine</item>
+        <item quantity="other">%d routines</item>
+    </plurals>
+    <string name="routines_folder_empty">Empty. Open the menu on a routine and choose Move to folder.</string>
+    <string name="routines_edit_hint">Hold the handle and drag to reorder.</string>
+
+    <!-- Menus -->
+    <string name="routines_row_options">More options for %1$s</string>
+    <string name="routines_folder_options">Folder options for %1$s</string>
+    <string name="routines_move_to_folder">Move to folder</string>
+    <string name="routines_delete">Delete</string>
+    <string name="routines_cancel">Cancel</string>
+    <string name="routines_rename">Rename</string>
+    <string name="routines_delete_folder">Delete folder</string>
+    <string name="routines_new_folder">New folder</string>
+
+    <!-- Dialogs -->
+    <string name="routines_delete_title">Delete routine?</string>
+    <string name="routines_delete_body">%1$s and its exercises will be removed.</string>
+    <string name="routines_delete_folder_title">Delete folder?</string>
+    <string name="routines_delete_folder_body">%1$s will be removed. Routines in it stay.</string>
+    <string name="routines_move_title">Move to folder</string>
+    <string name="routines_folder_dialog_new">New folder</string>
+    <string name="routines_folder_dialog_rename">Rename folder</string>
+    <string name="routines_folder_name">Folder name</string>
+    <string name="routines_folder_create">Create</string>
+    <string name="routines_folder_save">Save</string>
+    <string name="routines_folder_error_blank">Enter a name</string>
+    <string name="routines_folder_error_duplicate">A folder with this name already exists</string>
+
+    <!-- Edit mode -->
+    <string name="routines_reorder">Reorder %1$s</string>
+    <string name="routines_move_up">Move up</string>
+    <string name="routines_move_down">Move down</string>
+</resources>

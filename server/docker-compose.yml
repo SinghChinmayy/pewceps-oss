@@ -1,0 +1,45 @@
+# New project, volume and database names: the old `pewceps_pgdata` volume is never touched.
+name: pewceps-web
+
+services:
+  postgres:
+    # Alpine's tzdata keeps the older zone names browsers still report (e.g. Asia/Calcutta).
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: pewceps_web
+      POSTGRES_USER: pewceps
+      # Not reachable from outside the compose network.
+      POSTGRES_PASSWORD: pewceps
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pewceps -d pewceps_web"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgres://pewceps:pewceps@postgres:5432/pewceps_web
+      # Default for the time zone setting until one is chosen in the app.
+      TZ: ${TZ:-UTC}
+      # Default public address of the MCP endpoint; Settings → AI assistants overrides it.
+      MCP_PUBLIC_URL: ${MCP_PUBLIC_URL:-}
+    ports:
+      # Loopback only: there is no login. Reach it over Tailscale (`tailscale serve`).
+      - "127.0.0.1:${PEWCEPS_PORT:-8787}:8787"
+      # MCP and its OAuth pages only. The one port the Cloudflare Tunnel (run by the app) makes public.
+      - "127.0.0.1:${PEWCEPS_MCP_PORT:-8788}:8788"
+    extra_hosts:
+      # So an Open Wearables on the Docker host is reachable as http://host.docker.internal:<port>.
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+    name: pewceps_web_pgdata

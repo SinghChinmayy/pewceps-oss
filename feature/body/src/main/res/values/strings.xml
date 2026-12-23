@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Help sheet copy, one string per entry (design spec 2.12). -->
+    <string name="help_title">How to measure</string>
+    <string name="help_close">Close</string>
+
+    <string name="help_weight_name">Weight</string>
+    <string name="help_weight_text">Weigh at the same time each day, ideally in the morning before eating.</string>
+    <string name="help_body_fat_name">Body fat</string>
+    <string name="help_body_fat_text">Use the same device each time. Estimates from scales and handheld devices are rough, so look at the trend, not one reading.</string>
+
+    <string name="help_torso_intro">Keep the tape flat on bare skin or thin clothing, snug but not squeezing.</string>
+    <string name="help_neck_name">Neck</string>
+    <string name="help_neck_text">Just below the Adam\'s apple, tape level all round.</string>
+    <string name="help_shoulder_name">Shoulder</string>
+    <string name="help_shoulder_text">Around the widest part of the shoulders, over the deltoids, arms relaxed at your sides. A mirror helps keep the tape level.</string>
+    <string name="help_chest_name">Chest</string>
+    <string name="help_chest_text">Across the fullest part of the chest, under the arms, after a normal breath out.</string>
+    <string name="help_waist_name">Waist</string>
+    <string name="help_waist_text">At the navel, after a normal breath out. Don\'t pull your stomach in.</string>
+    <string name="help_hip_name">Hip</string>
+    <string name="help_hip_text">Around the widest part of the hips and buttocks, feet together.</string>
+
+    <string name="help_arms_intro">Keep the tape flat and snug, arm relaxed at your side. Measure both sides the same way.</string>
+    <string name="help_biceps_name">Biceps</string>
+    <string name="help_biceps_text">Halfway between shoulder and elbow.</string>
+    <string name="help_forearm_name">Forearm</string>
+    <string name="help_forearm_text">Around the widest part, below the elbow.</string>
+
+    <string name="help_legs_intro">Keep the tape flat and snug. Stand with your weight on both feet. Measure both sides the same way.</string>
+    <string name="help_thigh_name">Thigh</string>
+    <string name="help_thigh_text">Halfway between the hip crease and the knee.</string>
+    <string name="help_calf_name">Calf</string>
+    <string name="help_calf_text">Around the widest part of the lower leg.</string>
+</resources>

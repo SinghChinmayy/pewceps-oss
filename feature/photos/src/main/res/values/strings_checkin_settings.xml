@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="checkin_settings_title">Check-in settings</string>
+    <string name="checkin_settings_heading">Body check-in poses</string>
+    <string name="checkin_settings_body">A body photo check-in is done on a day when every pose below has a photo.</string>
+    <string name="checkin_settings_last_one">At least one pose is needed.</string>
+    <string name="checkin_settings_save_failed">Couldn\'t save. Try again.</string>
+    <string name="checkin_settings_group_description">Body check-in poses</string>
+</resources>

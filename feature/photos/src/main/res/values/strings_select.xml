@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Photos home: select several photos and delete them. Delete copy lives in strings_label.xml. -->
+    <plurals name="select_title">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <string name="select_close">Exit selection</string>
+    <!-- Long-press label and TalkBack custom action on a photo tile. -->
+    <string name="select_action">Select</string>
+</resources>

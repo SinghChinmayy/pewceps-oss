@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Exercise picker (the library in pick mode) -->
+    <string name="picker_title_add">Add exercises</string>
+    <string name="picker_title_replace">Replace exercise</string>
+    <string name="picker_add_count">Add (%1$d)</string>
+    <string name="picker_add_none">Add</string>
+    <string name="picker_selected">Selected</string>
+
+    <!-- Set table columns -->
+    <string name="routine_col_set">Set</string>
+    <string name="routine_col_kg">Kg</string>
+    <string name="routine_col_plus_kg">+Kg</string>
+    <string name="routine_col_minus_kg">−Kg</string>
+    <string name="routine_col_reps">Reps</string>
+    <string name="routine_col_time">Time</string>
+    <string name="routine_col_km">Km</string>
+    <string name="routine_blank_hint">–</string>
+    <string name="routine_bodyweight_hint">BW</string>
+
+    <!-- Routine detail -->
+    <string name="routine_detail_back">Back</string>
+    <string name="routine_detail_more">More options</string>
+    <string name="routine_detail_edit_menu">Edit</string>
+    <string name="routine_detail_delete_menu">Delete</string>
+    <string name="routine_detail_edit_button">Edit routine</string>
+    <string name="routine_detail_loading">Loading routine</string>
+    <string name="routine_not_found_title">Routine not found</string>
+    <string name="routine_not_found_body">It may have been deleted.</string>
+    <string name="routine_detail_no_exercises">No exercises in this routine yet.</string>
+    <string name="routine_detail_rest">Rest %1$s</string>
+    <string name="routine_superset_tag">Superset</string>
+    <string name="routine_delete_title">Delete routine?</string>
+    <string name="routine_delete_body">This removes the routine and its exercises. Past workouts are kept.</string>
+    <string name="routine_delete_confirm">Delete</string>
+    <string name="routine_delete_cancel">Cancel</string>
+
+    <!-- Routine editor -->
+    <string name="routine_editor_title_new">New routine</string>
+    <string name="routine_editor_title_edit">Edit routine</string>
+    <string name="routine_editor_cancel">Cancel</string>
+    <string name="routine_editor_save">Save</string>
+    <string name="routine_editor_name_label">Routine name</string>
+    <string name="routine_editor_name_hint">For example, Push day</string>
+    <string name="routine_editor_empty_title">No exercises yet</string>
+    <string name="routine_editor_empty_body">Add the exercises you want in this routine.</string>
+    <string name="routine_editor_add_exercise">Add exercise</string>
+    <string name="routine_editor_add_set">Add set</string>
+    <string name="routine_editor_delete_set">Delete set %1$d</string>
+    <string name="routine_editor_options_for">Options for %1$s</string>
+    <string name="routine_editor_rest_pill">Rest: %1$s</string>
+    <string name="routine_editor_rest_off">Off</string>
+    <string name="routine_editor_note_pill">Note</string>
+    <string name="routine_editor_note_label">Note for %1$s</string>
+    <string name="routine_editor_note_hint">Add a note</string>
+    <string name="routine_editor_save_failed">Could not save. Try again.</string>
+    <string name="routine_editor_loading">Loading routine</string>
+    <string name="routine_editor_value_label">%1$s, set %2$d</string>
+
+    <string name="routine_rest_title">Rest timer</string>
+    <string name="routine_rest_done">Done</string>
+
+    <string name="routine_menu_move_up">Move up</string>
+    <string name="routine_menu_move_down">Move down</string>
+    <string name="routine_menu_replace">Replace exercise</string>
+    <string name="routine_menu_superset_next">Superset with next</string>
+    <string name="routine_menu_superset_remove">Remove from superset</string>
+    <string name="routine_menu_remove">Remove exercise</string>
+
+    <string name="routine_discard_title">Discard changes?</string>
+    <string name="routine_discard_body">Your changes to this routine will be lost.</string>
+    <string name="routine_discard_confirm">Discard</string>
+    <string name="routine_discard_keep">Keep editing</string>
+</resources>

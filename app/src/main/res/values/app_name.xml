@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Overridden in src/debug so dev builds read "Pewceps Dev" under the launcher icon. -->
+    <string name="app_name" translatable="false">Pewceps</string>
+</resources>

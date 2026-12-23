@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_settings_title">Workout settings</string>
+    <string name="workout_settings_back">Back</string>
+    <string name="workout_settings_loading">Loading settings</string>
+
+    <!-- Rows -->
+    <string name="workout_settings_rest">Default rest timer</string>
+    <string name="workout_settings_rest_off">Off</string>
+    <string name="workout_settings_rest_explain">How long the timer runs after a set, unless the exercise has its own time.</string>
+    <string name="workout_settings_alert">Rest timer alert</string>
+    <string name="workout_settings_alert_explain">What happens when the rest timer ends.</string>
+    <string name="workout_settings_alert_sound_vibration">Sound and vibration</string>
+    <string name="workout_settings_alert_sound">Sound</string>
+    <string name="workout_settings_alert_vibration">Vibration</string>
+    <string name="workout_settings_alert_silent">Silent</string>
+    <string name="workout_settings_first_day">First day of the week</string>
+    <string name="workout_settings_first_day_explain">Used by the calendar and weekly charts</string>
+    <string name="workout_settings_day_monday">Monday</string>
+    <string name="workout_settings_day_saturday">Saturday</string>
+    <string name="workout_settings_day_sunday">Sunday</string>
+    <string name="workout_settings_previous">Previous workout values</string>
+    <string name="workout_settings_previous_explain">Which earlier sets show beside the ones you log.</string>
+    <string name="workout_settings_previous_exercise">Last time for this exercise</string>
+    <string name="workout_settings_previous_routine">Last time in this routine</string>
+    <string name="workout_settings_units">Units</string>
+    <string name="workout_settings_units_summary">kg · km</string>
+    <string name="workout_settings_import_fitnotes">Import from FitNotes</string>
+    <string name="workout_settings_import_fitnotes_summary">.fitnotes</string>
+
+    <!-- Switches -->
+    <string name="workout_settings_start_rest">Start rest timer after each set</string>
+    <string name="workout_settings_start_rest_note">The timer starts when you tick a set, for exercises that have a rest time.</string>
+    <string name="workout_settings_keep_awake">Keep screen awake during workout</string>
+    <string name="workout_settings_keep_awake_note">Turn this on if you do not want the phone to sleep between sets.</string>
+    <string name="workout_settings_warmups">Count warm-up sets in totals</string>
+    <string name="workout_settings_warmups_note">Off: warm-up sets stay out of volume, set totals and records.</string>
+
+    <!-- Developer (debug builds) -->
+    <string name="workout_settings_developer">Developer</string>
+    <string name="workout_settings_add_samples">Add sample workouts</string>
+    <plurals name="workout_settings_samples_added">
+        <item quantity="one">Added %d workout</item>
+        <item quantity="other">Added %d workouts</item>
+    </plurals>
+    <string name="workout_settings_samples_exist">You already have workouts</string>
+</resources>

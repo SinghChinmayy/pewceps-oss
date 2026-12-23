@@ -1,0 +1,55 @@
+package me.chinmaysingh.pewceps.core.health.extract
+
+import androidx.health.connect.client.records.NutritionRecord
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.buildJsonObject
+
+/** Serializes all 45 properties of [NutritionRecord] (name, meal type, energy, and all 41 micro/macronutrients). */
+internal fun serializeNutritionFields(record: NutritionRecord): JsonObject = buildJsonObject {
+    putOpt("name", record.name)
+    put("mealType", JsonPrimitive(record.mealType))
+    put("mealTypeLabel", JsonPrimitive(HealthEnumLabels.mealType(record.mealType)))
+    putOpt("energyKcal", record.energy?.inKilocalories)
+    putOpt("energyFromFatKcal", record.energyFromFat?.inKilocalories)
+    putOpt("proteinGrams", record.protein?.inGrams)
+    putOpt("totalCarbohydrateGrams", record.totalCarbohydrate?.inGrams)
+    putOpt("totalFatGrams", record.totalFat?.inGrams)
+    putOpt("saturatedFatGrams", record.saturatedFat?.inGrams)
+    putOpt("unsaturatedFatGrams", record.unsaturatedFat?.inGrams)
+    putOpt("monounsaturatedFatGrams", record.monounsaturatedFat?.inGrams)
+    putOpt("polyunsaturatedFatGrams", record.polyunsaturatedFat?.inGrams)
+    putOpt("transFatGrams", record.transFat?.inGrams)
+    putOpt("cholesterolGrams", record.cholesterol?.inGrams)
+    putOpt("dietaryFiberGrams", record.dietaryFiber?.inGrams)
+    putOpt("sugarGrams", record.sugar?.inGrams)
+    putOpt("caffeineGrams", record.caffeine?.inGrams)
+    putOpt("sodiumGrams", record.sodium?.inGrams)
+    putOpt("potassiumGrams", record.potassium?.inGrams)
+    putOpt("calciumGrams", record.calcium?.inGrams)
+    putOpt("ironGrams", record.iron?.inGrams)
+    putOpt("magnesiumGrams", record.magnesium?.inGrams)
+    putOpt("zincGrams", record.zinc?.inGrams)
+    putOpt("phosphorusGrams", record.phosphorus?.inGrams)
+    putOpt("chlorideGrams", record.chloride?.inGrams)
+    putOpt("copperGrams", record.copper?.inGrams)
+    putOpt("manganeseGrams", record.manganese?.inGrams)
+    putOpt("seleniumGrams", record.selenium?.inGrams)
+    putOpt("chromiumGrams", record.chromium?.inGrams)
+    putOpt("molybdenumGrams", record.molybdenum?.inGrams)
+    putOpt("iodineGrams", record.iodine?.inGrams)
+    putOpt("vitaminAGrams", record.vitaminA?.inGrams)
+    putOpt("thiaminGrams", record.thiamin?.inGrams)
+    putOpt("riboflavinGrams", record.riboflavin?.inGrams)
+    putOpt("niacinGrams", record.niacin?.inGrams)
+    putOpt("pantothenicAcidGrams", record.pantothenicAcid?.inGrams)
+    putOpt("vitaminB6Grams", record.vitaminB6?.inGrams)
+    putOpt("biotinGrams", record.biotin?.inGrams)
+    putOpt("folateGrams", record.folate?.inGrams)
+    putOpt("folicAcidGrams", record.folicAcid?.inGrams)
+    putOpt("vitaminB12Grams", record.vitaminB12?.inGrams)
+    putOpt("vitaminCGrams", record.vitaminC?.inGrams)
+    putOpt("vitaminDGrams", record.vitaminD?.inGrams)
+    putOpt("vitaminEGrams", record.vitaminE?.inGrams)
+    putOpt("vitaminKGrams", record.vitaminK?.inGrams)
+}
